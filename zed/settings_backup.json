@@ -1,0 +1,55 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "icon_theme": "Material Icon Theme",
+  "git": {
+    "date_format": "locale"
+  },
+  "proxy": "",
+  "disable_ai": false,
+  "terminal": {
+    "font_size": 20.0,
+  },
+  "ui_font_size": 18.0,
+  "buffer_font_size": 20.0,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
+  "lsp": {
+    "jdtls": {
+      "binary": {
+        "path": "jdtls",
+        "arguments": []
+      }
+    }
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  // Font
+  "buffer_font_family": "JetBrains Mono",
+  "buffer_font_size": 14,
+  "buffer_line_height": "comfortable",
+  "buffer_font_features": { "calt": true },   // ligature'lar; istemezsen false yap
+  "terminal": { "font_family": "JetBrains Mono" },
+
+  // Rust için faydalı
+  "inlay_hints": { "enabled": true },          // tip ve parametre ipuçları
+  "preferred_line_length": 100,                // rustfmt'nin varsayılan max_width değeri
+  "wrap_guides": [100],                         // 100. sütuna dikey çizgi
+
+  // Genel kullanım
+  "relative_line_numbers": false,
+  "git": { "inline_blame": { "enabled": true } },
+  "show_whitespaces": "boundary",               // satır sonundaki gereksiz boşlukları gösterir
+  "autosave": "on_focus_change",               // başka pencereye geçince kaydet (rustfmt da çalışır)
+  "telemetry": { "diagnostics": false, "metrics": false }
+}
